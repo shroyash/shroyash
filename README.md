@@ -155,7 +155,7 @@ A multi-tenant college communication platform designed to connect students, teac
 - Class and Subject Management
 - Doubt Discussion System
 - Notifications
-- AI-Assisted Administrative Workflows
+- AI-Assisted Administrative Workflow
 
 **Source Code:** [View CollegeBridge Backend](https://github.com/shroyash/college-bridge)
 
